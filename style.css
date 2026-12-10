@@ -363,6 +363,18 @@ section > h2 {
     font-size: 0.95rem;
 }
 
+/* Repo Tags */
+.repo-tag {
+    font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+}
+
 /* PR Status Badges */
 .pr-status {
     font-size: 0.75rem;
